@@ -5,6 +5,9 @@ public class Curso {
     private String descricao;
     private int horario;
 
+    public Curso() {
+    }
+
     public String getTitulo() {
         return titulo;
     }
