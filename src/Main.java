@@ -9,13 +9,13 @@ public class Main {
 
         curso1.setTitulo("Curso Java");
         curso1.setDescricao("Descrição Curso Java");
-        curso1.setHorario(8);
+        curso1.setCargaHoraria(8);
 
         Curso curso2 = new Curso();
 
         curso2.setTitulo("Curso Spring");
         curso2.setDescricao("Descrição Curso Spring");
-        curso2.setHorario(6);
+        curso2.setCargaHoraria(6);
 
         Mentoria mentoria = new Mentoria();
         mentoria.setTitulo("Mentoria Java");
