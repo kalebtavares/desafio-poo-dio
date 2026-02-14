@@ -28,4 +28,13 @@ public class Curso {
     public void setHorario(int horario) {
         this.horario = horario;
     }
+
+    @Override
+    public String toString() {
+        return "Curso{" +
+                "titulo='" + titulo + '\'' +
+                ", descricao='" + descricao + '\'' +
+                ", horario=" + horario +
+                '}';
+    }
 }
