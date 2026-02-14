@@ -1,4 +1,6 @@
+import br.com.dio.desafio.dominio.Bootcamp;
 import br.com.dio.desafio.dominio.Curso;
+import br.com.dio.desafio.dominio.Dev;
 import br.com.dio.desafio.dominio.Mentoria;
 
 import java.time.LocalDate;
@@ -24,9 +26,29 @@ public class Main {
 
 
 
-        System.out.println(curso1);
+        /*System.out.println(curso1);
         System.out.println(curso2);
-        System.out.println(mentoria);
+        System.out.println(mentoria);*/
+
+        Bootcamp bootcamp = new Bootcamp();
+        bootcamp.setNome("Bootcamp Java Developer");
+        bootcamp.setDescricao("Descição Bootcamp Java Developer");
+        bootcamp.getConteudos().add(curso1);
+        bootcamp.getConteudos().add(curso2);
+
+        Dev devKaleb = new Dev();
+        devKaleb.setNome("Kaleb");
+        devKaleb.inscreverBootcamp(bootcamp);
+        System.out.println("Conteúdos inscritos Kaleb " + devKaleb.getConteudosInscritos());
+        devKaleb.progredir();
+        System.out.println("Conteúdos concluidos Kaleb " + devKaleb.getContudosConcluidos());
+
+        Dev devAlice = new Dev();
+        devAlice.setNome("Alice");
+        devAlice.inscreverBootcamp(bootcamp);
+        System.out.println("Conteúdos inscritos Alice " + devAlice.getConteudosInscritos());
+        devAlice.progredir();
+        System.out.println("Conteúdos concluidos Alice " + devAlice.getContudosConcluidos());
     }
 
 }
